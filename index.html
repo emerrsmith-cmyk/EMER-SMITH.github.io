@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Poppy Marlowe's Kitchen Notes</title>
+  <meta name="description" content="A fictional personal site: a hobby baker's notes, projects and recipes.">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">Poppy Marlowe</a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="#writing">Writing</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark theme">
+        <span aria-hidden="true" id="theme-icon">&#9790;</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <p class="eyebrow">Hello, I'm Poppy</p>
+      <h1 id="hero-title">Flour on my hands, notes in my pocket.</h1>
+      <p class="lead">I bake on weekends and write down what goes right (and very wrong). Pull up a chair, the kettle's on.</p>
+      <a class="button" href="#writing">Read my latest</a>
+    </section>
+
+    <section id="writing" class="wrap" aria-labelledby="writing-title">
+      <h2 id="writing-title">Writing</h2>
+      <article id="featured" class="featured" tabindex="-1" aria-live="polite">
+        <noscript><p>Please turn on JavaScript to read the posts.</p></noscript>
+      </article>
+      <h3 class="list-title">More notes</h3>
+      <ul id="post-list" class="post-list"></ul>
+    </section>
+
+    <section id="projects" class="wrap" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">Recipe</span>
+          <h3>Grandma-style apple pie</h3>
+          <p>A lattice-top pie I keep tweaking. Version nine finally has a crust that stays crisp.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Challenge</span>
+          <h3>30-day bread challenge</h3>
+          <p>One new loaf every day for a month. Mostly edible, always educational.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Event</span>
+          <h3>Cookie swap</h3>
+          <p>Every December, a dozen friends bring a dozen cookies and leave with twelve different kinds.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Keepsake</span>
+          <h3>Family recipe book</h3>
+          <p>Collecting handwritten recipe cards into one stained, much-loved binder.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="wrap" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <div class="about">
+        <svg class="avatar" role="img" aria-label="Illustration of a smiling baker with a chef's hat" viewBox="0 0 200 200">
+          <circle cx="100" cy="100" r="98" fill="var(--avatar-bg)"/>
+          <path d="M55 70 q-10 -35 25 -38 q10 -22 40 -8 q30 -5 28 30 q10 10 -5 22 h-80 q-15 -2 -8 -6z" fill="#fff"/>
+          <rect x="62" y="84" width="76" height="14" rx="4" fill="#f1e4d3"/>
+          <circle cx="100" cy="125" r="38" fill="#f2c9a0"/>
+          <circle cx="86" cy="120" r="4" fill="#3b2a20"/>
+          <circle cx="114" cy="120" r="4" fill="#3b2a20"/>
+          <path d="M84 135 q16 16 32 0" fill="none" stroke="#3b2a20" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="76" cy="132" r="6" fill="#e8a08a" opacity=".6"/>
+          <circle cx="124" cy="132" r="6" fill="#e8a08a" opacity=".6"/>
+          <path d="M45 200 q10 -45 55 -45 q45 0 55 45z" fill="#c4573a"/>
+        </svg>
+        <div>
+          <p>I'm Poppy, a made-up baker with a very real love of butter. I started baking to feel less stressed and ended up with a drawer full of notes about hydration, oven quirks and why cakes sink.</p>
+          <p>This little site is where I share what I learn, so my friends can laugh at the failures and borrow the wins.</p>
+          <ul class="facts">
+            <li>Favorite bake: cinnamon rolls, still warm</li>
+            <li>Kitchen rule: taste the dough, always</li>
+            <li>Current obsession: laminated pastry</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <form id="contact-form" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <p id="form-error" class="form-error" role="alert" hidden></p>
+        <button class="button" type="submit">Send message</button>
+      </form>
+      <p id="form-thanks" class="thanks" tabindex="-1" hidden>Thanks! This demo form doesn't actually send anything.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Poppy Marlowe. Fictional site, made up for practice.</p>
+    </div>
+  </footer>
+</body>
+</html>
